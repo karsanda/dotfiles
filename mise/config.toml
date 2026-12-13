@@ -1,7 +1,7 @@
 [tools]
 go = "latest"
 java = "17"
-node = "22"
+node = "24"
 python = "3"
 ruby = "3"
 rust = "latest"
